@@ -9,9 +9,9 @@ Workflow: Plan → Implement → Run.
 - [x] Verification: Trigger a test Jira webhook; verify the data appears in the DB logs.
 
 ## Phase 2: Codebase Indexing & Grounding (Vertical Slice 2)
-- [ ] Indexing: Execute gcloud gemini code-repository-indexes create for the private repo .
-- [ ] Grounding Service: Implement the Vertex AI RAG tool to fetch code snippets relevant to the Jira ticket description .
-- [ ] Verification: Query the agent: "@repo Find the export button implementation"; confirm file paths are correct.
+- [x] Indexing: Execute gcloud gemini code-repository-indexes create for the private repo .
+- [x] Grounding Service: Implement the Vertex AI RAG tool to fetch code snippets relevant to the Jira ticket description .
+- [x] Verification: Query the agent: "@repo Find the export button implementation"; confirm file paths are correct.
 
 ## Phase 3: Synthesis & Automation Loop (Vertical Slice 3)
 - [ ] Code Synthesis: Build orchestration logic to feed Jira data + Grounded code into Gemini 1.5 Pro [Image 1].
