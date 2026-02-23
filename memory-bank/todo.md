@@ -14,9 +14,9 @@ Workflow: Plan → Implement → Run.
 - [x] Verification: Query the agent: "@repo Find the export button implementation"; confirm file paths are correct.
 
 ## Phase 3: Synthesis & Automation Loop (Vertical Slice 3)
-- [ ] Code Synthesis: Build orchestration logic to feed Jira data + Grounded code into Gemini 1.5 Pro [Image 1].
-- [ ] GitHub Integration: Automate the creation of a feature branch (fix/JIRA-KEY), committing code, and opening a PR.
-- [ ] Verification: Pass a dummy bug description; verify a GitHub PR is opened automatically.
+- [x] Code Synthesis: Build orchestration logic to feed Jira data + Grounded code into Gemini 1.5 Pro [Image 1].
+- [x] GitHub Integration: Automate the creation of a feature branch (fix/JIRA-KEY), committing code, and opening a PR.
+- [x] Verification: Pass a dummy bug description; verify a GitHub PR is opened automatically.
 
 ## Phase 4: Developer Review & Resolution (Vertical Slice 4)
 - [ ] Dashboard UI: Implement the Antigravity "Mission Control" dashboard using React/Tailwind.
