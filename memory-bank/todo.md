@@ -3,10 +3,10 @@
 Workflow: Plan → Implement → Run.
 
 ## Phase 1: Infrastructure & The Ingestion Bridge (Vertical Slice 1)
-- [ ] Setup GCP: Enable Vertex AI API and Developer Connect.
-- [ ] FastAPI Listener: Build /webhook/jira endpoint to ingest issue keys and summaries.
-- [ ] Database Init: Create bugs table in PostgreSQL to store ticket state (PENDING, ANALYZING, READY).
-- [ ] Verification: Trigger a test Jira webhook; verify the data appears in the DB logs.
+- [x] Setup GCP: Enable Vertex AI API and Developer Connect.
+- [x] FastAPI Listener: Build /webhook/jira endpoint to ingest issue keys and summaries.
+- [x] Database Init: Create bugs table in PostgreSQL to store ticket state (PENDING, ANALYZING, READY).
+- [x] Verification: Trigger a test Jira webhook; verify the data appears in the DB logs.
 
 ## Phase 2: Codebase Indexing & Grounding (Vertical Slice 2)
 - [ ] Indexing: Execute gcloud gemini code-repository-indexes create for the private repo .
