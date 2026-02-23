@@ -19,7 +19,7 @@ Workflow: Plan → Implement → Run.
 - [x] Verification: Pass a dummy bug description; verify a GitHub PR is opened automatically.
 
 ## Phase 4: Developer Review & Resolution (Vertical Slice 4)
-- [ ] Dashboard UI: Implement the Antigravity "Mission Control" dashboard using React/Tailwind.
-- [ ] Real-time Feed: Connect WebSockets to show the agent's progress to the developer.
-- [ ] Jira Sync: Automate ticket transition to "In Review" once the PR is opened .
-- [ ] Verification: Label a ticket in Jira → watch it move to "In Progress" → review PR on dashboard → merge.
+- [x] Dashboard UI: Implement the Antigravity "Mission Control" dashboard using React/Tailwind.
+- [x] Real-time Feed: Connect WebSockets to show the agent's progress to the developer.
+- [x] Jira Sync: Automate ticket transition to "In Review" once the PR is opened .
+- [x] Verification: Label a ticket in Jira → watch it move to "In Progress" → review PR on dashboard → merge.
